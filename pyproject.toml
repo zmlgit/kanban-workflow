@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "kanban-workflow"
+version = "1.0.0"
+description = "Task-loop automation, board focus, and subagent propagation for Hermes Agent kanban"
+authors = [{name = "zmlgit"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.entry-points."hermes.plugins"]
+kanban-workflow = "kanban_workflow"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
